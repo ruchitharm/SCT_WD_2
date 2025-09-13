@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stopwatch</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container light-theme">
+        <h1>Stopwatch</h1>
+        <div class="theme-selector">
+            Theme:
+            <select id="theme">
+                <option value="light">Light</option>
+                <option value="dark">Dark</option>
+            </select>
+        </div>
+        <div class="display">
+            <span id="hours">00</span>:<span id="minutes">00</span>:<span id="seconds">00</span>.<span id="milliseconds">000</span>
+        </div>
+        <div class="controls">
+            <button id="startBtn" class="green">Start</button>
+            <button id="lapBtn" class="blue">Lap</button>
+            <button id="resetBtn" class="red">Reset</button>
+        </div>
+        <h2>Lap Times</h2>
+        <ul id="lapList"></ul>
+        <h2>Run History</h2>
+        <div id="runHistory">No runs recorded yet.</div>
+        <button id="clearHistoryBtn">Clear History</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

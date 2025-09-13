@@ -1,0 +1,164 @@
+body {
+    display: flex; /* Enable flexbox */
+    justify-content: center; /* Center horizontally */
+    align-items: center; /* Center vertically */
+    min-height: 100vh; /* Ensure body takes full viewport height */
+    margin: 0; /* Remove default body margin */
+    font-family: 'Arial', sans-serif;
+    background-color: #e0f7fa; /* A light blue color */
+    color: #333;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.container {
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    width: 350px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.container.dark-theme {
+    background-color: #333;
+    color: #eee;
+}
+
+h1 {
+    color: #007bff;
+    margin-bottom: 20px;
+}
+
+.container.dark-theme h1 {
+    color: #66b3ff;
+}
+
+.theme-selector {
+    margin-bottom: 20px;
+    font-size: 1.1em;
+}
+
+.theme-selector select {
+    padding: 8px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    margin-left: 10px;
+}
+
+.display {
+    font-size: 2.5em;
+    font-weight: bold;
+    margin-bottom: 30px;
+    color: #333;
+}
+
+.container.dark-theme .display {
+    color: #eee;
+}
+
+.controls button {
+    padding: 12px 25px;
+    font-size: 1em;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: 0 5px;
+    transition: background-color 0.2s ease;
+}
+
+.controls .green {
+    background-color: #28a745;
+    color: white;
+}
+
+.controls .green:hover {
+    background-color: #218838;
+}
+
+.controls .blue {
+    background-color: #007bff;
+    color: white;
+}
+
+.controls .blue:hover {
+    background-color: #0056b3;
+}
+
+.controls .red {
+    background-color: #dc3545;
+    color: white;
+}
+
+.controls .red:hover {
+    background-color: #c82333;
+}
+
+h2 {
+    margin-top: 30px;
+    margin-bottom: 10px;
+    color: #555;
+}
+
+.container.dark-theme h2 {
+    color: #bbb;
+}
+
+#lapList {
+    list-style: none;
+    padding: 0;
+    max-height: 150px;
+    overflow-y: auto;
+    border: 1px solid #eee;
+    border-radius: 5px;
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.container.dark-theme #lapList {
+    border-color: #555;
+}
+
+#lapList li {
+    padding: 8px 15px;
+    border-bottom: 1px solid #eee;
+}
+
+.container.dark-theme #lapList li {
+    border-bottom: 1px solid #555;
+}
+
+#lapList li:last-child {
+    border-bottom: none;
+}
+
+#runHistory {
+    background-color: #f9f9f9;
+    padding: 15px;
+    border-radius: 5px;
+    min-height: 50px;
+    text-align: left;
+    white-space: pre-wrap; /* Preserve formatting */
+    border: 1px solid #eee;
+}
+
+.container.dark-theme #runHistory {
+    background-color: #444;
+    border-color: #555;
+}
+
+#clearHistoryBtn {
+    background-color: #6c757d;
+    color: white;
+    padding: 10px 20px;
+    font-size: 0.9em;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 15px;
+    transition: background-color 0.2s ease;
+}
+
+#clearHistoryBtn:hover {
+    background-color: #5a6268;
+}
